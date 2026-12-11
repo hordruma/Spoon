@@ -1,0 +1,15 @@
+{
+  "instrument": "BRIEF-A",
+  "assessed_at": "2026-01-15T00:00:00Z",
+  "notes": "Example BRIEF-A import. Replace every T-score with the values from your own report, then run: spoon profile import docs/examples/brief-a-report-example.json --profile reference --assessment brief-2026",
+  "scores": {
+    "inhibit_t": 65,
+    "shift_t": 58,
+    "emotional_control_t": 55,
+    "initiate_t": 72,
+    "working_memory_t": 70,
+    "plan_organize_t": 66,
+    "task_monitor_t": 68,
+    "organization_materials_t": 60
+  }
+}

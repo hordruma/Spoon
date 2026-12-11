@@ -1,0 +1,11 @@
+{
+  "instrument": "generic",
+  "assessed_at": "2026-01-15T00:00:00Z",
+  "notes": "Example generic import for pre-normalized readings. Values are 0..1 spared-ness (1.0 = fully spared, 0.0 = maximal impairment). Axis is capacity or deployment; provenance is clinical, self_report, passive, or gamified_battery.",
+  "readings": [
+    { "dimension": "working_memory", "axis": "deployment", "provenance": "self_report", "value": 0.35 },
+    { "dimension": "initiation", "axis": "deployment", "provenance": "self_report", "value": 0.4 },
+    { "dimension": "task_monitoring", "axis": "deployment", "provenance": "self_report", "value": 0.45 },
+    { "dimension": "processing_speed", "axis": "capacity", "provenance": "clinical", "value": 0.85 }
+  ]
+}
